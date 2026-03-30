@@ -1,0 +1,60 @@
+{
+  "stadium": "Levi's Stadium - FIFA 2026",
+  "total_capacity": 68500,
+  "zones": [
+    {
+      "id": "A",
+      "name": "Zone A - North Stand",
+      "x_start": 0.0,
+      "y_start": 0.0,
+      "x_end": 0.5,
+      "y_end": 0.5,
+      "max_capacity": 150
+    },
+    {
+      "id": "B",
+      "name": "Zone B - South Stand",
+      "x_start": 0.5,
+      "y_start": 0.0,
+      "x_end": 1.0,
+      "y_end": 0.5,
+      "max_capacity": 150
+    },
+    {
+      "id": "C",
+      "name": "Zone C - East Stand",
+      "x_start": 0.0,
+      "y_start": 0.5,
+      "x_end": 0.33,
+      "y_end": 1.0,
+      "max_capacity": 100
+    },
+    {
+      "id": "D",
+      "name": "Zone D - West Stand",
+      "x_start": 0.33,
+      "y_start": 0.5,
+      "x_end": 0.66,
+      "y_end": 1.0,
+      "max_capacity": 100
+    },
+    {
+      "id": "E",
+      "name": "Zone E - VIP Section",
+      "x_start": 0.66,
+      "y_start": 0.5,
+      "x_end": 1.0,
+      "y_end": 0.75,
+      "max_capacity": 80
+    },
+    {
+      "id": "F",
+      "name": "Zone F - Exit Corridor",
+      "x_start": 0.66,
+      "y_start": 0.75,
+      "x_end": 1.0,
+      "y_end": 1.0,
+      "max_capacity": 50
+    }
+  ]
+}
